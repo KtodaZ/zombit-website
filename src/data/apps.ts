@@ -325,7 +325,7 @@ export const ALL_APPS: AppEntry[] = [
       },
       {
         q: "Is it on iPhone and Android?",
-        a: "Both. On the App Store it is listed as “ALL - HLL Artillery Calculator”, and on Google Play as “Wardogs & HLL Calculator”.",
+        a: "Both. On the App Store it is listed as “ALL - Artillery Calculator”, and on Google Play as “Wardogs & HLL Calculator”.",
       },
       {
         q: "Is this an official Hell Let Loose app?",
@@ -360,7 +360,7 @@ export const ALL_APPS: AppEntry[] = [
         kind: "ios",
         url: "https://apps.apple.com/us/app/all-hll-artillery-calculator/id1616413054",
         label: "Download on the App Store",
-        title: "ALL - HLL Artillery Calculator",
+        title: "ALL - Artillery Calculator",
       },
       {
         kind: "android",

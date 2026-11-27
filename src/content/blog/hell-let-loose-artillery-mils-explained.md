@@ -132,7 +132,7 @@ The math is easy on paper and harder with tanks rolling toward your gun and your
 
 A note on fair play: a pinned post on the Hell Let Loose Steam forum says third-party modification tools or overlays that give some players an unfair advantage are "not condoned," and that players who use them risk anti-cheat action. Artillery Let Loose is a separate phone app; it doesn't modify the game, read its data or draw over it. Servers can set their own rules, so check yours if you're unsure.
 
-As of October 2026, Artillery Let Loose is **rated 4.7 on Google Play** from over 1,200 ratings and 4.9 on the App Store. It's **free on Android** (with ads) and $1.99 on iPhone, with no ads on iOS. It's listed as "Wardogs & HLL Calculator" on Google Play and "ALL - HLL Artillery Calculator" on the App Store.
+As of October 2026, Artillery Let Loose is **rated 4.7 on Google Play** from over 1,200 ratings and 4.9 on the App Store. It's **free on Android** (with ads) and $1.99 on iPhone, with no ads on iOS. It's listed as "Wardogs & HLL Calculator" on Google Play and "ALL - Artillery Calculator" on the App Store.
 
 **Stop doing mil math under fire: [get Artillery Let Loose](/artillery-calculator/)** for iPhone or Android, and [join the Discord](https://discord.gg/PsuUYHAKkT) to report a number that looks off.
 
