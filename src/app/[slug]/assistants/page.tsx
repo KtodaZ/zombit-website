@@ -49,7 +49,7 @@ const FAQ: Faq[] = [
   },
   {
     q: "Can the assistant read or edit my calendar?",
-    a: "No. It never reads your calendar or creates or edits events. It sees the titles and times of upcoming events your phone already watches, and it can change only Always On Time’s alarm settings. For anything about the events themselves, use your assistant’s calendar connector.",
+    a: "No. It never reads your calendar or creates or edits events. It sees the titles, times and your invitation responses for upcoming events your phone already watches, and it can change only Always On Time’s alarm settings. For anything about the events themselves, use your assistant’s calendar connector.",
   },
   {
     q: "What happens if my phone is offline?",
@@ -89,7 +89,7 @@ export default function AssistantsPage() {
             Plus, and nothing is shared until you connect one.
           </p>
           <ul className="mt-6 flex flex-wrap gap-2 text-[0.9375rem] text-ink">
-            {["What rings tomorrow morning?", "Make my 3pm ring 15 minutes earlier", "Pause alarms until Monday"].map(
+            {["What rings tomorrow morning?", "Review my alarms for next week", "Make my 3pm ring 15 minutes earlier", "Pause alarms until Monday"].map(
               (e) => (
                 <li key={e} className="border border-rule-soft bg-plate px-3 py-1.5 font-display italic">
                   “{e}”
@@ -203,6 +203,10 @@ export default function AssistantsPage() {
           <ul>
             <li>Tell you which alarms will ring, and when, for the next 30 days on calendars the app watches.</li>
             <li>Explain why an event rings when it does, or why it has no alarm.</li>
+            <li>
+              Review your week when you ask: point out events with no alarm or alarms that may come too late,
+              and suggest changes for you to approve.
+            </li>
             <li>List your calendars and alarm settings, and the last 14 days of alarm history.</li>
             <li>
               Change alarms for one event, every event in a recurring series, a whole calendar, or the app
@@ -255,8 +259,8 @@ export default function AssistantsPage() {
           <ul>
             <li>
               While an assistant is connected, your phone keeps a copy of its upcoming alarms in your
-              account for it: event titles, start and end times, calendar names, and alarm settings for
-              the next 30 days. It never includes descriptions, attendees, locations, meeting links, or
+              account for it: event titles, start and end times, your invitation responses, calendar names,
+              and alarm settings for up to the next 30 days (the next 4 days on iPhone). It never includes descriptions, attendees, locations, meeting links, or
               travel places.
             </li>
             <li>
