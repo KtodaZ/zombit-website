@@ -155,6 +155,7 @@ export const ALL_APPS: AppEntry[] = [
           "See each trip as a timeline: when the alarm rings, when to leave, when you arrive and when the event starts",
           "Joining online or not going this time? Mark it for one event and its leave alarms are skipped",
           "Turn travel alarms on or off for each calendar",
+          "Use a rule to ring before your first travel alarm so you have time to get ready",
         ],
       },
       {
@@ -167,6 +168,7 @@ export const ALL_APPS: AppEntry[] = [
       {
         title: "Accessibility",
         items: [
+          "Preview your alarm tone and spoken announcement in Sound & voice",
           "Choose spoken alarms, stronger vibration or flashing alerts",
           "Spoken alarms read a meeting title in its own language when your phone has a voice for it",
           "Show the Join button early to allow time for captions or an interpreter",

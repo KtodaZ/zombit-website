@@ -3,7 +3,7 @@ title: "Calendar Alarms You Can Hear, Feel or See on Android"
 description: "Use spoken alarms, stronger vibration, flashing alerts and easier dismiss controls in Always On Time. Make room to set up captions before a meeting."
 slug: "accessible-calendar-alarms-android"
 date: "2026-10-30"
-updated: "2026-11-16"
+updated: "2026-12-12"
 app: "always-on-time"
 kind: "guide"
 faq:
@@ -28,11 +28,11 @@ We make Always On Time. These are features in our app, and this guide covers its
 
 ## Choose how the alarm gets your attention
 
-Open **Settings > Accessibility** in Always On Time. The settings are grouped around getting your attention, stopping the alarm and joining a meeting. Spoken alarms are available with **Sound and vibration**; vibration patterns are available with **Sound and vibration** or **Vibration only**.
+Open **Settings > Sound & voice** to choose what you hear. For flash alerts and easier ways to stop the alarm, open **Settings > Accessibility**. Spoken alarms are available with **Sound and vibration**; vibration patterns are available with **Sound and vibration** or **Vibration only**.
 
 If a sound alone is easy to miss, try a different combination:
 
-- **Spoken alarms** can say the event name and how soon it starts. Choose the details you want to hear, then preview the announcement.
+- **Spoken alarms** can say the event name and how soon it starts. In **Sound & voice**, choose the details under **What it says**. Tap **Preview voice** to hear a sample.
 - **Vibration pattern:** **Strong** uses long, full-strength buzzes. **Rising** starts gently and builds to full strength.
 - **Flash alerts** blink the screen and, when available, the phone's flashlight while the alarm rings. They are optional; leave them off if flashing light is uncomfortable for you.
 

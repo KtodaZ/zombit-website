@@ -3,7 +3,7 @@ title: "Google Calendar Travel Time on Android: Get Time-to-Leave Alarms"
 description: "Google Calendar won't add travel time for you. Always On Time plans the trip and rings a full-screen alarm when it's time to leave, for any way you travel."
 slug: "google-calendar-travel-time-android"
 date: "2026-10-17"
-updated: "2026-10-31"
+updated: "2026-12-12"
 app: "always-on-time"
 kind: "guide"
 faq:
@@ -99,6 +99,12 @@ For events with an address coming up in the next few days, the app estimates the
 Tap an event's alarms to see the trip as a timeline: when the alarm rings, when to leave, when you arrive and when the event starts. You can add or change alarms before you leave and before the event right there.
 
 For driving, **live traffic** lets the leave time move when roads are slow. Without it, driving estimates use typical traffic for that time of day. Live traffic is part of Always On Time Plus, which is free for a limited time right now.
+
+### How do I get a reminder to get ready before I leave?
+
+On Android, open **Settings > Alarm rules** in Always On Time and tap **Add a rule**. Choose which events should match, then set the rule to add a ring. Under **Ring before**, choose **First travel alarm**, pick how much earlier to ring and tap **Save rule**.
+
+For example, if your first travel alarm is at 8:30 and you need 15 minutes to pack, the rule rings at 8:15. If the first travel alarm moves to 8:20, the reminder moves to 8:05. For a matching event without a planned trip, the rule counts back from the event start instead.
 
 ### Things to know
 
