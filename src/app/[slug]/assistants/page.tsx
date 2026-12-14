@@ -117,7 +117,7 @@ export default function AssistantsPage() {
             <li>
               Always On Time on your phone, from{" "}
               <a href="https://play.google.com/store/apps/details?id=com.zombitstudios.alwaysontime">Google Play</a>{" "}
-              on Android or the <a href="https://testflight.apple.com/join/eDkjtRpg">iPhone beta on TestFlight</a>.
+              on Android or the <a href="https://apps.apple.com/app/id6829013126">App Store</a> on iPhone.
               On iPhone, changes from an assistant apply the next time you open the app.
             </li>
             <li>

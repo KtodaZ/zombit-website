@@ -3,7 +3,7 @@ title: "A Calendar Widget for Android That Shows When Each Alarm Rings"
 description: "Add Always On Time's Today, Cards or Next up widget to your Android home screen to see your events, when each alarm rings and when to leave, and turn an alarm off in one tap."
 slug: "calendar-alarm-widget-android"
 date: "2026-11-16"
-updated: "2026-11-16"
+updated: "2026-12-14"
 app: "always-on-time"
 kind: "guide"
 faq:
@@ -28,6 +28,8 @@ sources:
 ---
 
 Always On Time's home screen widgets show your upcoming events together with **when each alarm will ring**, so you can see the rest of your day, and whether anything is set to ring, without opening an app. There are three: **Today**, **Cards** and **Next up**. Tap any event to turn its alarm off or on.
+
+Always On Time is also [available on iPhone](/blog/google-calendar-alarm-iphone/) through the [App Store](https://apps.apple.com/app/id6829013126). This guide covers Android; the home screen widgets are Android-only.
 
 We make Always On Time. These widgets are part of its Android app, which turns calendar events into full-screen alarms.
 

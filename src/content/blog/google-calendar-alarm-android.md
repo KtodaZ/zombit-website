@@ -3,7 +3,7 @@ title: "How to Make Google Calendar Events Ring Like an Alarm on Android"
 description: "Google Calendar on Android sends notifications, not alarms. Use these settings to make them harder to miss, or Always On Time to turn events into real alarms."
 slug: "google-calendar-alarm-android"
 date: "2026-10-17"
-updated: "2026-11-16"
+updated: "2026-12-14"
 app: "always-on-time"
 kind: "guide"
 faq:
@@ -37,6 +37,8 @@ sources:
 ---
 
 Google Calendar on Android can't ring like an alarm clock. It only sends notifications. You can get close by setting the right notification times, picking a louder tone, letting calendar alerts through Do Not Disturb, and turning on pop-up alerts. If you need an event to keep ringing on a full screen until you deal with it, you need a calendar alarm app.
+
+Always On Time is also [available on iPhone](/blog/google-calendar-alarm-iphone/) through the [App Store](https://apps.apple.com/app/id6829013126). This guide covers Android.
 
 > **Our pick: Always On Time**
 >

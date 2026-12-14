@@ -62,8 +62,8 @@ existing Google Analytics property (`G-8VH9SBYS6Z`, property "zombit.io").
   These paths are fixed: the apps, the cloud service's redirects, and store listings link to them.
 - Store availability differs per app and must be stated accurately, never uniformly. Store titles
   differ from the app names for two apps, and both are shown:
-  - **Always On Time** — Android only (`com.zombitstudios.alwaysontime`, listed as "Calendar
-    Alarm: Always On Time"). No iOS build exists.
+  - **Always On Time** — iPhone (iOS 26.1+, `6829013126`) and Android
+    (`com.zombitstudios.alwaysontime`), listed as "Calendar Alarm: Always On Time" on both stores.
   - **Artillery Let Loose** — iOS (`1616413054`, "ALL - HLL Artillery Calculator", $1.99) and
     Android (`flutter.app.artillery_let_loose`, "Wardogs & HLL Calculator", free with in-app
     purchases).

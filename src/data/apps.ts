@@ -123,10 +123,10 @@ export const ALL_APPS: AppEntry[] = [
     slug: "always-on-time",
     name: "Always On Time",
     shortName: "Always On Time",
-    descriptor: "Calendar meeting alarm for Android, coming soon to iPhone",
+    descriptor: "Calendar meeting alarms for iPhone and Android",
     line: "Turns calendar events into full-screen alarms, so the next meeting does not slip past.",
     lede:
-      "Always On Time turns your calendar events, appointments, and meetings into full-screen alarms with sound and vibration. Use it with Google Calendar and other calendars synced to your Android phone, then join a meeting straight from the alarm screen.",
+      "Always On Time turns your calendar events, appointments, and meetings into full-screen alarms with sound and vibration. Available on iPhone and Android, it works with Google Calendar and calendars on your phone, with meeting links ready to open from the alarm screen.",
     body: [
       "When you are absorbed in a task, a calendar notification is easy to miss. Always On Time gives meetings and appointments a full alarm instead, so you notice when it is time to switch. It is built for people with ADHD, people who experience time blindness, and anyone with back-to-back calls who simply loses track of time.",
       "On Android, the app reads the calendars available through Android’s device calendar. A calendar has to be synced to your phone and appear in the app’s calendar selection; a calendar visible only inside another app may not be available.",
@@ -139,18 +139,18 @@ export const ALL_APPS: AppEntry[] = [
           "Choose which calendars the app monitors",
           "Set alarms before an event, including 5, 10, or 15-minute reminders",
           "Add more than one alarm per meeting to give yourself time to prepare",
-          "Choose sound and vibration, then snooze or dismiss from the alarm screen",
-          "Give each calendar its own alarm times, sound, volume, vibration and color",
+          "Choose your alarm sound, then snooze or dismiss from the alarm screen",
+          "Give each calendar its own alarm times, sound and color; Android also offers volume and vibration controls",
           "Skip events with words you choose in the title, like “Lunch”",
-          "Start alarms quietly and build to full volume over up to 90 seconds",
-          "Alarms can appear over your lock screen once the required Android permissions are on",
+          "On Android, start alarms quietly and build to full volume over up to 90 seconds",
+          "Alarms ring on the lock screen using AlarmKit on iPhone or full-screen alerts on Android, with the required permissions",
         ],
       },
       {
         title: "Leave on time",
         items: [
           "Optional travel alarms tell you when to leave, based on driving, transit, cycling, or walking time",
-          "Live traffic for driving is part of Always On Time Plus, free for a limited time",
+          "Live traffic for driving is included on iPhone; on Android it is part of Always On Time Plus, free for a limited time",
           "Choose where the trip starts and how early you want to arrive",
           "See each trip as a timeline: when the alarm rings, when to leave, when you arrive and when the event starts",
           "Joining online or not going this time? Mark it for one event and its leave alarms are skipped",
@@ -169,13 +169,13 @@ export const ALL_APPS: AppEntry[] = [
         title: "Accessibility",
         items: [
           "Preview your alarm tone and spoken announcement in Sound & voice",
-          "Choose spoken alarms, stronger vibration or flashing alerts",
+          "Choose spoken alarms on both platforms; Android also offers stronger vibration and flashing alerts",
           "Spoken alarms read a meeting title in its own language when your phone has a voice for it",
           "Show the Join button early to allow time for captions or an interpreter",
         ],
       },
       {
-        title: "Home screen widgets",
+        title: "Home screen widgets (Android)",
         items: [
           "Today, Cards and Next up widgets show your events and when each alarm rings",
           "Tap an event to turn its alarm on or off, add another alarm or open the event",
@@ -191,7 +191,7 @@ export const ALL_APPS: AppEntry[] = [
       {
         title: "Set up for reliable alarms",
         items: [
-          "Guided setup for notifications, exact alarms, full-screen alerts, and battery settings",
+          "Guided setup for calendar access and alarms on iPhone; notifications, exact alarms, full-screen alerts and battery settings on Android",
           "Upcoming alarms are restored after a phone restart",
         ],
       },
@@ -211,11 +211,11 @@ export const ALL_APPS: AppEntry[] = [
       },
       {
         q: "Does it work with Outlook or calendars other than Google?",
-        a: "It reads any calendar available through Android’s device calendar. The calendar has to be synced to your phone and appear in the app’s calendar selection. A calendar that is visible only inside another app may not be available.",
+        a: "On Android, it reads calendars synced to the device calendar. On iPhone, it reads calendars on your phone, and you can connect Google directly. In either case, choose the calendars you want in the app; calendars visible only inside another app may not be available.",
       },
       {
         q: "Is Always On Time available on iPhone?",
-        a: "Not yet. Always On Time is on Google Play for Android. It is not on the App Store yet.",
+        a: "Yes. Always On Time is free to download on the App Store for iPhone running iOS 26.1 or later, and on Google Play for Android.",
       },
       {
         q: "Will my alarms still ring after I restart my phone?",
@@ -262,6 +262,12 @@ export const ALL_APPS: AppEntry[] = [
     },
     stores: [
       {
+        kind: "ios",
+        url: "https://apps.apple.com/app/id6829013126",
+        label: "Download on the App Store",
+        title: "Calendar Alarm: Always On Time",
+      },
+      {
         kind: "android",
         url: "https://play.google.com/store/apps/details?id=com.zombitstudios.alwaysontime",
         label: "Get it on Google Play",
@@ -272,7 +278,7 @@ export const ALL_APPS: AppEntry[] = [
     schemaCategory: "ProductivityApplication",
     category: "Productivity",
     notes: [
-      "Android. Not on the App Store yet.",
+      "iPhone (iOS 26.1 or later) and Android.",
       "No ads.",
       "Your calendar is processed on your phone to schedule alarms.",
     ],
