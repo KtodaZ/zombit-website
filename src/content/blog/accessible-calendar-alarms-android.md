@@ -3,7 +3,7 @@ title: "Calendar Alarms You Can Hear, Feel or See on Android"
 description: "Use spoken alarms, stronger vibration, flashing alerts and easier dismiss controls in Always On Time. Make room to set up captions before a meeting."
 slug: "accessible-calendar-alarms-android"
 date: "2026-10-30"
-updated: "2026-12-12"
+updated: "2026-12-14"
 app: "always-on-time"
 kind: "guide"
 faq:
@@ -23,6 +23,8 @@ sources:
 ---
 
 A calendar alarm should get your attention in a way that works for you. In Always On Time on Android, you can choose spoken alarms, stronger vibration or flashing alerts, then adjust how you stop the alarm and when its Join button appears.
+
+Always On Time is also [available on iPhone](/blog/google-calendar-alarm-iphone/) through the [App Store](https://apps.apple.com/app/id6829013126). This guide covers Android; vibration controls and flashing alerts are Android-only.
 
 We make Always On Time. These are features in our app, and this guide covers its Android version.
 

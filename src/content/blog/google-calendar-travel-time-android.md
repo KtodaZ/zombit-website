@@ -3,7 +3,7 @@ title: "Google Calendar Travel Time on Android: Get Time-to-Leave Alarms"
 description: "Google Calendar won't add travel time for you. Always On Time plans the trip and rings a full-screen alarm when it's time to leave, for any way you travel."
 slug: "google-calendar-travel-time-android"
 date: "2026-10-17"
-updated: "2026-12-12"
+updated: "2026-12-14"
 app: "always-on-time"
 kind: "guide"
 faq:
@@ -43,6 +43,8 @@ sources:
 ---
 
 Google Calendar doesn't add travel time to your events automatically, and its Android notification settings have no "time to leave" option. A reminder 15 minutes before a dentist appointment is no help if the drive takes 25. You have three practical fixes: use an app that plans the trip and rings an alarm when it's time to go, connect your calendar to Waze for traffic-based driving alerts, or add travel time by hand.
+
+Always On Time is also [available on iPhone](/blog/google-calendar-alarm-iphone/) through the [App Store](https://apps.apple.com/app/id6829013126). This guide covers Android. Travel alarms and live traffic are included on iPhone, with no Plus subscription.
 
 > **Our pick: Always On Time**
 >

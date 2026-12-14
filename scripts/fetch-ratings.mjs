@@ -17,6 +17,7 @@ const OUT = new URL("../src/data/ratings.json", import.meta.url);
 
 // Keys match `ratingsKey` in src/data/apps.ts.
 const IOS = {
+  alwaysontime: "6829013126",
   artillery: "1616413054",
   montessori: "6760267134",
   wordgarden: "6781898007",

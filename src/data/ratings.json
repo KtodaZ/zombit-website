@@ -1,16 +1,30 @@
 {
-  "fetchedAt": "2026-10-17",
+  "fetchedAt": "2026-12-14",
   "apps": {
+    "alwaysontime": {
+      "ios": {
+        "score": null,
+        "count": null,
+        "price": 0,
+        "currency": "USD"
+      },
+      "android": {
+        "score": 5,
+        "count": 23,
+        "price": 0,
+        "currency": "USD"
+      }
+    },
     "artillery": {
       "ios": {
         "score": 4.9,
-        "count": 22,
+        "count": 23,
         "price": 1.99,
         "currency": "USD"
       },
       "android": {
         "score": 4.7,
-        "count": 1219,
+        "count": 1222,
         "price": 0,
         "currency": "USD"
       }
@@ -19,7 +33,7 @@
       "ios": {
         "score": 4.8,
         "count": 4,
-        "price": 1.99,
+        "price": 0.99,
         "currency": "USD"
       },
       "android": {
@@ -50,14 +64,6 @@
         "price": 0.99,
         "currency": "USD"
       },
-      "android": {
-        "score": null,
-        "count": null,
-        "price": 0,
-        "currency": "USD"
-      }
-    },
-    "alwaysontime": {
       "android": {
         "score": null,
         "count": null,

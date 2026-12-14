@@ -3,7 +3,7 @@ title: "Calendar Alarm Apps for Android Compared (2026)"
 description: "Google Calendar only sends notifications on Android. Always On Time turns events into free, ad-free full-screen alarms. How it compares with ZenLendar and more."
 slug: "calendar-alarm-apps-android-comparison"
 date: "2026-10-17"
-updated: "2026-11-16"
+updated: "2026-12-14"
 app: "always-on-time"
 kind: "comparison"
 faq:
@@ -46,6 +46,8 @@ sources:
 ---
 
 On Android, Google Calendar can only send notifications. It can't ring like an alarm clock. You can make those notifications louder and harder to miss with a few settings. If you need a full-screen alarm that keeps ringing until you snooze or dismiss it, you need a separate app. This guide compares Google Calendar's own settings with the main alarm apps.
+
+Always On Time is also [available on iPhone](/blog/google-calendar-alarm-iphone/) through the [App Store](https://apps.apple.com/app/id6829013126). This guide covers Android.
 
 > **Our pick: Always On Time**
 >
