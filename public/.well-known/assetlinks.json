@@ -1,0 +1,13 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.zombitstudios.softdays",
+      "sha256_cert_fingerprints": [
+        "2A:15:5C:03:2A:B0:80:07:CE:06:D1:25:49:94:CE:23:06:2A:EF:20:FA:E2:20:BE:17:7B:F6:DD:7F:36:EC:63",
+        "DA:77:81:45:19:BC:F9:79:3A:EF:BB:A9:0B:93:D3:47:99:BE:B6:4E:4E:F1:BB:B5:2F:59:26:34:36:6F:42:F5"
+      ]
+    }
+  }
+]

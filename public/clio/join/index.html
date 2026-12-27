@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Opened by an invite link when the app doesn't take it. The invite code sits after the #, so
+     it never reaches a server. Keep this page free of analytics and outside requests. -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#FBFAFC">
+<title>You’re invited to Clio</title>
+<meta property="og:title" content="You’re invited to Clio">
+<meta property="og:description" content="Tap to open your invite.">
+<meta property="og:image" content="https://zombit.io/clio/join/icon.png">
+<link rel="icon" href="icon.png">
+<style>
+@font-face { font-family: Title; src: url(title.ttf); font-display: swap; }
+* { box-sizing: border-box; }
+body {
+  margin: 0; min-height: 100vh; min-height: 100svh; padding: 32px 24px; display: grid; place-content: center; justify-items: center;
+  color: #25222E; text-align: center; font: 17px/1.5 system-ui, sans-serif;
+  background: radial-gradient(90% 60% at 80% 0, #DDEFF6 0, transparent 70%), radial-gradient(90% 60% at 10% 100%, #E7E8F8 0, transparent 70%), #FBFAFC;
+}
+img { width: 72px; height: 72px; border-radius: 18px; }
+h1 { margin: 28px 0 0; font: 400 34px/1.2 Title, Georgia, serif; letter-spacing: -.01em; }
+p { margin: 12px 0 0; max-width: 19rem; color: #625D6B; }
+a { display: flex; align-items: center; justify-content: center; min-width: 200px; height: 56px; margin-top: 36px; padding: 0 28px; border-radius: 28px; background: #25222E; color: #fff; font-weight: 600; text-decoration: none; }
+a:focus-visible { outline: 2px solid #25222E; outline-offset: 3px; }
+[hidden] { display: none; }
+.small { margin-top: 32px; font-size: 15px; }
+</style>
+</head>
+<body>
+<img src="icon.png" alt="">
+<h1 id="title">You’re invited to Clio</h1>
+<p id="lead">Open this link on your Android phone.</p>
+<a id="open" hidden>Open Clio</a>
+<p class="small">Clio is in private testing on Android. If you don’t have it yet, ask the person who invited you.</p>
+<script>
+var code = location.hash.slice(1).toLowerCase();
+var lead = document.getElementById('lead'), open = document.getElementById('open');
+if (!/^[0-9a-f]{32}$/.test(code)) {
+  document.getElementById('title').textContent = 'This link isn’t complete';
+  lead.textContent = 'Ask for a new one.';
+} else if (/Android/i.test(navigator.userAgent)) {
+  lead.textContent = 'Your partner wants to share with you.';
+  open.href = 'intent://join/' + code + '#Intent;scheme=softdays;package=com.zombitstudios.softdays;end';
+  open.hidden = false;
+}
+</script>
+</body>
+</html>
