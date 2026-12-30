@@ -3,7 +3,7 @@ title: "Manage Calendar Alarms with Claude or ChatGPT via MCP"
 description: "Ask which calendar alarms will ring or change their settings through Always On Time's optional MCP connector for Claude and ChatGPT."
 slug: "calendar-alarms-claude-chatgpt-mcp"
 date: "2026-10-30"
-updated: "2026-12-14"
+updated: "2026-12-29"
 app: "always-on-time"
 kind: "guide"
 faq:
@@ -52,7 +52,7 @@ The connector cannot create, move or delete calendar events. If you want to resc
 
 It also cannot change sounds, voices or phone permissions. Those controls stay in Always On Time on your phone. For spoken alarms, flashing alerts and easier dismiss controls, see the [Android accessibility guide](/blog/accessible-calendar-alarms-android/).
 
-On iPhone, open the app to apply assistant changes. If your phone is offline when an assistant changes a setting, the change waits in your account until the phone next syncs. Ask it to confirm the change reached your phone before relying on it for an upcoming meeting.
+If your phone is offline when an assistant changes a setting, the change waits in your account until the phone next syncs. Ask it to confirm the change reached your phone before relying on it for an upcoming meeting.
 
 ## Know what you are sharing
 

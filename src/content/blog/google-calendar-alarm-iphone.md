@@ -3,7 +3,7 @@ title: "How to Get a Real Alarm for Google Calendar Meetings on iPhone"
 description: "Always On Time is now on iPhone. Turn Google Calendar events into alarms, open meeting links and get time-to-leave alarms for appointments."
 slug: "google-calendar-alarm-iphone"
 date: "2026-12-14"
-updated: "2026-12-14"
+updated: "2026-12-29"
 app: "always-on-time"
 kind: "guide"
 faq:
@@ -40,7 +40,7 @@ When an event contains a Google Meet, Zoom, Microsoft Teams or Webex link, Alway
 
 For appointments with a physical address, turn on **Plan time to leave** under **Getting there** in Settings. Choose driving, public transit, biking or walking, and plan from your location or saved places. Travel alarms and live traffic are included on iPhone.
 
-You can also use spoken alarms or [connect Claude or ChatGPT](/always-on-time/assistants/) to check upcoming alarms and change alarm settings. On iPhone, open the app to apply an assistant's changes.
+You can also use spoken alarms or [connect Claude or ChatGPT](/always-on-time/assistants/) to check upcoming alarms and change alarm settings.
 
 ## Which phone do you use?
 
