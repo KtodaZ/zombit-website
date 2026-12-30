@@ -3,7 +3,7 @@ title: "How to Make Google Calendar Events Ring Like an Alarm on Android"
 description: "Google Calendar on Android sends notifications, not alarms. Use these settings to make them harder to miss, or Always On Time to turn events into real alarms."
 slug: "google-calendar-alarm-android"
 date: "2026-10-17"
-updated: "2026-12-14"
+updated: "2026-12-29"
 app: "always-on-time"
 kind: "guide"
 faq:
@@ -160,7 +160,8 @@ A few details that matter for alarms:
 - **It uses the alarm volume.** Alarms play through Android's alarm sound, not the notification sound, so check your alarm volume.
 - **It holds off during calls.** If you're already on a call when an alarm is due, it vibrates once and tries again five minutes later.
 - **It survives restarts.** Upcoming alarms are restored after you reboot.
-- **You can adjust or pause alarms.** Change alarms per event, per recurring series or per calendar, skip one, or pause all alarms for a while.
+- **You can adjust or pause alarms.** Change alarms per event, per recurring series or per calendar, skip one, or pause one calendar while your others keep ringing.
+- **Snooze for the time you need.** Snooze for anywhere from 1 minute to 24 hours, and edit the six snooze shortcuts on the alarm menu.
 - **Each calendar can sound different.** Give a work calendar its own alarm times, sound, volume, vibration and color, separate from a personal one.
 - **Some events can stay quiet.** Under **Skip events containing**, list words like "Lunch" or "Focus", and events with those words in the title won't ring.
 

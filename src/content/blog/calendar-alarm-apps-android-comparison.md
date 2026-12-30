@@ -3,7 +3,7 @@ title: "Calendar Alarm Apps for Android Compared (2026)"
 description: "Google Calendar only sends notifications on Android. Always On Time turns events into free, ad-free full-screen alarms. How it compares with ZenLendar and more."
 slug: "calendar-alarm-apps-android-comparison"
 date: "2026-10-17"
-updated: "2026-12-14"
+updated: "2026-12-29"
 app: "always-on-time"
 kind: "comparison"
 faq:
@@ -116,9 +116,9 @@ Always On Time is our app. It **turns calendar events into full-screen alarms** 
 
 What it does, per its Play listing and app:
 
-- **Full-screen alarms, not banners.** By default an alarm rings for two minutes, and you can set it to ring until you snooze or dismiss it. Alarms play at your alarm volume, not the notification volume.
+- **Full-screen alarms, not banners.** By default an alarm rings for two minutes, and you can set it to ring until you snooze or dismiss it. Alarms play at your alarm volume, not the notification volume. Snooze durations run from 1 minute to 24 hours, with editable snooze shortcuts.
 - **One tap from the alarm to the meeting.** It detects Google Meet, Zoom, Microsoft Teams and Webex links, so you can join from the alarm screen.
-- **Alarms that fit your day.** Choose which calendars to watch, set several alarms per event (such as 10 minutes before and at the start), and adjust settings per calendar or per event. Each calendar can have its own sound, volume, vibration and color, and events with words you choose in the title, like "Lunch", can be skipped.
+- **Alarms that fit your day.** Choose which calendars to watch, set several alarms per event (such as 10 minutes before and at the start), and adjust settings per calendar or per event. Each calendar can have its own sound, volume, vibration and color, you can pause one calendar while the others keep ringing, and events with words you choose in the title, like "Lunch", can be skipped.
 - **Guided setup for reliable alarms.** It walks you through notifications, exact alarms, full-screen alerts and battery settings, and alarms are restored after a restart.
 - **Leave-on-time alarms.** Optional travel-time alarms for events with an address ring when it's time to leave. Live traffic for these is part of Always On Time Plus, which is free for a limited time.
 - **Designed with ADHD and time blindness in mind**, with no scores or streaks.
